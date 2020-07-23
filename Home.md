@@ -1,0 +1,1 @@
+Please refer to this post: [Graph Markov Network](https://zhiyongcui.com/blog/2020/07/16/graph-markov-network.html)
